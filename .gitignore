@@ -1,0 +1,60 @@
+# --- Python & Environment ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- IDE & OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Data & Checkpoints ---
+*.mp4
+*.csv
+processed_data/
+checkpoints/
+
+# --- Local app/runtime data ---
+.ui_mvp_data/
+.analysis_data/
+.kaggle_cache/
+smoke_dataset/
+smoke_outputs/
+
+# --- Local datasets & trained artifacts ---
+dataset/
+models/
+*.pt
+*.pkl
+*.dat
+*.ckpt
+*.h5
+*.npy
+*.npz
+*.joblib
+
+# --- Environment files ---
+.env
+.env.*
+!.env.example
+
+# --- opencode ---
+.opencode/
+
+# --- Frontend ---
+artifacts/
+dist/
+node_modules/
+.cache/
+coverage/
+playwright-report/
+test-results/
+.vite/
+storybook-static/
